@@ -32,6 +32,10 @@ The 8-K could disclose a range of material developments (e.g., management change
 - The RSS summary does not include the 8-K's contents, so materiality and specific impacts cannot be determined from this summary alone.
 - No filing date or description of the nature of the 8-K is provided in the summary; additional review of the linked EDGAR filing is required to assess significance.
 
+## Sources
+
+- [Momentus Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/1781162/000114036126045751/ef20086617_8k.htm) — 2026-11-26 07:15 KST
+
 ## Related events
 
 - [[event-44|Momentus Inc. files 8-K]]

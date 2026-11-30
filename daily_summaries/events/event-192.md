@@ -51,6 +51,6 @@ The award directs a sizable near-term revenue stream and engineering workload to
 - [[event-24|Northrop Grumman, Canadian Space Agency repurpose their Gateway projects]]
 - [[event-112|NORTHROP GRUMMAN CORP /DE/ files 10-Q]]
 - [[event-188|NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch]]
+- [[event-196|NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25]]
 - [[event-1|NRO to expand use of HawkEye 360’s satellite intelligence]]
 - [[event-2|New report takes closer look at the Space Force spending surge]]
-- [[event-8|NASA Selects Companies to Provide Payload Processing Services]]

@@ -42,7 +42,7 @@ The 8-K filing signals a corporate disclosure or material development by Globals
 - [[event-36|Amazon files application for direct-to-device satellite constellation]]
 - [[event-153|Globalstar, Inc. files 10-Q]]
 - [[event-27|Satellite manufacturing thrives in California despite cost and regulatory pressures]]
-- [[event-30|GILAT SATELLITE NETWORKS LTD referenced Form 6‑K filings on SEC EDGAR (multiple archive entries referenced)]]
+- [[event-30|Multiple Form 6‑K filings by GILAT SATELLITE NETWORKS LTD posted to SEC EDGAR (Aug–Nov 2026)]]
 - [[event-85|Starfighters Space, Inc. files multiple Form 8-Ks on EDGAR (3 filings identified)]]
 - [[event-98|Sidus Space Inc. files multiple Form 8‑K notices on SEC EDGAR (multiple RSS items)]]
 - [[event-113|AST SpaceMobile, Inc. files Form 8‑K entries on SEC EDGAR (multiple EDGAR URLs observed; contents not summarized)]]

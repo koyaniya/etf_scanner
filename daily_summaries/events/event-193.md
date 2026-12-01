@@ -3,35 +3,40 @@ event_id: 193
 status: "ACTIVE"
 event_type: "LEGAL_OR_COMPLIANCE"
 event_date: null
-impact_direction: "UNCERTAIN"
+impact_direction: "MIXED"
 impact_strength: 1
-importance_score: 15
-confidence: 0.25
+importance_score: 10
+confidence: 0.6
 time_horizon: "UNCERTAIN"
 companies:
   - "STMicroelectronics NV [company_id: 33]"
 topics:
-updated_at: "2026-11-24T07:01:58.276164+00:00"
+updated_at: "2026-12-01T12:02:52.302452+00:00"
 ---
 
-# STMicroelectronics N.V. files 6-K
+# STMicroelectronics N.V. files Form 6-K(s) to SEC EDGAR
 
-STMicroelectronics N.V. submitted a Form 6‑K (Report of Foreign Private Issuer) to the U.S. SEC (EDGAR); the RSS summary provides no details of the filing content.
+STMicroelectronics N.V. submitted one or more Form 6‑K (Report of Foreign Private Issuer) filings to the U.S. SEC; supplied RSS/EDGAR summaries contain no substantive details of filing contents. Two separate EDGAR items are shown in the linked analyses (published 2026-11-23 and 2026-11-30), each described as a 'REPORT OF FOREIGN PRIVATE ISSUER'.
 
 ## Industry implication
 
-Unknown based on the provided summary. If the 6‑K contains material disclosures (e.g., on financials, supply contracts, export controls, or product issues), it could have downstream implications for customers and suppliers in sectors that use STMicroelectronics components, including space-related hardware; the summary does not state any such content.
+Unknown from the available summaries. If the 6‑K(s) contain material disclosures (financial results, corporate actions, contracts, export-control or product issues), there could be downstream effects for STMicroelectronics customers and suppliers, including those in space-related hardware; the provided summaries do not include such content.
 
 ## Key facts
 
-- The RSS item reports: "SEC EDGAR 6‑K filing by STMicroelectronics N.V.. REPORT OF FOREIGN PRIVATE ISSUER."
-- Source: SEC EDGAR (URL in RSS summary: https://www.sec.gov/Archives/edgar/data/932787/000094787126001042/ss7095704_6k.htm).
-- The article was published to the RSS feed on 2026-11-23 (publication metadata in the supplied summary).
+- Linked EDGAR item (analysis_id 297 / article_id 3936) URL: https://www.sec.gov/Archives/edgar/data/932787/000094787126001042/ss7095704_6k.htm; article published to RSS on 2026-11-23; described as 'REPORT OF FOREIGN PRIVATE ISSUER'.
+- Linked EDGAR item (analysis_id 309 / article_id 4122) URL: https://www.sec.gov/Archives/edgar/data/932787/000094787126001067/ss7115081_6k.htm; article published to RSS on 2026-11-30; described as 'REPORT OF FOREIGN PRIVATE ISSUER'.
+- Both linked analyses and the current event record report a Form 6‑K filing by STMicroelectronics N.V. on SEC EDGAR, but the provided summaries do not include the filings' substantive contents.
 
 ## Risks
 
-- The supplied summary does not include the 6‑K's contents, so any operational or financial impact on STMicroelectronics or its customers (including space-sector customers) is unknown.
-- Relying on the filing to assess impact requires reviewing the full 6‑K; without that, direction and magnitude of effects are highly uncertain.
+- The supplied RSS/EDGAR summaries do not include the 6‑K contents; any operational, financial or contractual impacts on STMicroelectronics or its customers/suppliers are unknown.
+- Assessing materiality or downstream effects requires reviewing the full 6‑K document(s); without that, the direction and magnitude of any impact are highly uncertain.
+- There is ambiguity whether this record refers to a single 6‑K or multiple separate 6‑K filings; this complicates event tracking and any attempt to tie a specific disclosure to impacts.
+
+## Sources
+
+- [STMicroelectronics N.V. files 6-K](https://www.sec.gov/Archives/edgar/data/932787/000094787126001067/ss7115081_6k.htm) — 2026-12-01 04:51 KST
 
 ## Related events
 

@@ -42,3 +42,4 @@ A 10-Q filing provides updated financial and operating disclosures that can infl
 
 - [[event-9|Intuitive Machines wins contract for three GEO satellites]]
 - [[event-119|Intuitive Machines, Inc. files SEC Form 8-K (multiple filings reported)]]
+- [[event-197|Intuitive Machines, Inc. files 8-K]]

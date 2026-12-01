@@ -54,7 +54,7 @@ This is a corporate regulatory disclosure; any industry or market impact depends
 - [[event-167|AST SpaceMobile, Inc. files 10-Q]]
 - [[event-174|AST SpaceMobile presses case for developing own launch vehicle]]
 - [[event-27|Satellite manufacturing thrives in California despite cost and regulatory pressures]]
-- [[event-30|GILAT SATELLITE NETWORKS LTD referenced Form 6‑K filings on SEC EDGAR (multiple archive entries referenced)]]
+- [[event-30|Multiple Form 6‑K filings by GILAT SATELLITE NETWORKS LTD posted to SEC EDGAR (Aug–Nov 2026)]]
 - [[event-85|Starfighters Space, Inc. files multiple Form 8-Ks on EDGAR (3 filings identified)]]
 - [[event-98|Sidus Space Inc. files multiple Form 8‑K notices on SEC EDGAR (multiple RSS items)]]
 - [[event-119|Intuitive Machines, Inc. files SEC Form 8-K (multiple filings reported)]]

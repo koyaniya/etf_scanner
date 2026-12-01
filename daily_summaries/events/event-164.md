@@ -41,4 +41,4 @@ Routine SEC quarterly filing; likely limited direct impact on the broader space 
 
 - [[event-48|Karman Holdings Inc. files 8-K (multiple filings reported)]]
 - [[event-51|Karman Holdings Inc. files 8-K]]
-- [[event-165|Karman Holdings Inc. files 8-K]]
+- [[event-165|Karman Holdings Inc. files SEC Form 8-K(s)]]

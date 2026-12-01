@@ -36,10 +36,6 @@ The agreement signals continued NASA emphasis on integrating large primes with s
 - Mentor‑protégé agreements do not guarantee future contract awards or long‑term supplier performance improvements.
 - Program renaming and announcements do not ensure continued funding or successful implementation across the supply chain.
 
-## Sources
-
-- [NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement](https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/) — 2026-11-26 04:06 KST
-
 ## Related events
 
 - [[event-38|Boeing still working with NASA to schedule next Starliner flight]]

@@ -6,38 +6,42 @@ event_date: null
 impact_direction: "UNCERTAIN"
 impact_strength: 1
 importance_score: 30
-confidence: 0.3
+confidence: 0.33
 time_horizon: "UNCERTAIN"
 companies:
   - "Karman Holdings Inc [company_id: 1]"
 topics:
-updated_at: "2026-11-07T03:01:31.637439+00:00"
+updated_at: "2026-12-01T12:02:24.762944+00:00"
 ---
 
-# Karman Holdings Inc. files 8-K
+# Karman Holdings Inc. files SEC Form 8-K(s)
 
-Karman Holdings Inc. filed a Form 8-K with the U.S. SEC, as indicated by the SEC EDGAR entry referenced in the RSS summary. The provided summary does not disclose the contents of the 8-K.
+Karman Holdings Inc. submitted at least one Form 8-K to the U.S. SEC; EDGAR entries for Karman are available at two distinct URLs and timestamps in November 2026. The supplied summaries do not disclose the substantive content of the 8-K filings, so the material impact of the filings on the company is unclear.
 
 ## Industry implication
 
-Unclear from the summary. Depending on the filing's content, the 8-K could affect Karman Holdings' regulatory/compliance status, investor sentiment, or disclosure of material contracts or events; the industry impact cannot be determined without the filing details.
+The filings are regulatory disclosures; without their substance the implications for Karman Holdings' operations, contracts, financial position, or the wider industry cannot be determined. Any material information in the filings (e.g., leadership changes, contracts, financings, or legal matters) could have short‑term or longer‑term significance for the company.
 
 ## Key facts
 
-- RSS item title: "Karman Holdings Inc. files 8-K".
-- Summary text: "SEC EDGAR 8-K filing by Karman Holdings Inc.."
-- Source URL: https://www.sec.gov/Archives/edgar/data/2040127/000119312526449899/krmn-20261105.htm
-- Article published_at timestamp: 2026-11-05T21:17:31+00:00.
+- RSS/article title in one feed: "Karman Holdings Inc. files 8-K".
+- EDGAR URL (submitted in one analysis): https://www.sec.gov/Archives/edgar/data/2040127/000119312526449899/krmn-20261105.htm
+- Article published_at timestamp for that URL: 2026-11-05T21:17:31+00:00.
+- EDGAR URL (submitted in second analysis): https://www.sec.gov/Archives/edgar/data/2040127/000119312526482208/krmn-20261130.htm
+- Article published_at timestamp for that URL: 2026-11-30T22:00:15+00:00.
+- Both linked analyses describe an SEC EDGAR Form 8-K filing by Karman Holdings Inc. but do not provide the filings' contents.
 
 ## Risks
 
-- Summary does not include the 8-K's substance, preventing assessment of materiality.
+- The supplied summaries do not include the 8-K(s)' substantive content, preventing assessment of materiality.
 - Potential market or investor reactions depend entirely on undisclosed filing details.
-- If the 8-K discloses regulatory, legal, or contract developments, there could be downstream effects for the company not captured here.
+- If the 8-K(s) disclose regulatory, legal, leadership, contract, or financing developments, there could be downstream effects for the company not captured here.
+- Presence of multiple EDGAR URLs/timestamps suggests more than one filing or multiple postings; the relationship between them is not described in the summaries.
 
 ## Sources
 
 - [Karman Holdings Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/2040127/000119312526449899/krmn-20261105.htm) — 2026-11-06 06:17 KST
+- [Karman Holdings Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/2040127/000119312526482208/krmn-20261130.htm) — 2026-12-01 07:00 KST
 
 ## Related events
 

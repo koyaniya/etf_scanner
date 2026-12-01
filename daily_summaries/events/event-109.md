@@ -46,6 +46,6 @@ A Form 10-Q is a routine quarterly SEC filing that may contain updated financial
 - [[event-9|Intuitive Machines wins contract for three GEO satellites]]
 - [[event-15|Space Force awards five companies $60 million to prototype multi-vendor connections to SpaceX-built network]]
 - [[event-23|Kepler books Neutron for 2028 optical relay launch]]
-- [[event-30|GILAT SATELLITE NETWORKS LTD referenced Form 6‑K filings on SEC EDGAR (multiple archive entries referenced)]]
+- [[event-30|Multiple Form 6‑K filings by GILAT SATELLITE NETWORKS LTD posted to SEC EDGAR (Aug–Nov 2026)]]
 - [[event-34|Telesat lands $1.63 billion Canadian defense contract]]
 - [[event-36|Amazon files application for direct-to-device satellite constellation]]

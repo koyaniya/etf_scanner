@@ -45,4 +45,4 @@ Unknown pending review of the 8-K contents. The filing(s) could be routine with 
 
 - [[event-51|Karman Holdings Inc. files 8-K]]
 - [[event-164|Karman Holdings Inc. files 10-Q]]
-- [[event-165|Karman Holdings Inc. files 8-K]]
+- [[event-165|Karman Holdings Inc. files SEC Form 8-K(s)]]

@@ -51,3 +51,4 @@ This is a routine SEC quarterly filing by a publicly listed space-data company. 
 - [[event-47|APOD: 2026 August 26 – JWST Images The Lion’s Head Nebula]]
 - [[event-67|NASA’s Moon Orbiter Spots New, ‘Once-in-Century’ Moon Crater]]
 - [[event-139|NASA’s James Webb Space Telescope Captures Eerie Cat’s Head]]
+- [[event-198|Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering]]

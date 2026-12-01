@@ -45,3 +45,4 @@ Because the RSS summary gives no details, the filing is a routine regulatory/com
 - [[event-120|LOCKHEED MARTIN CORP files 10-Q]]
 - [[event-121|LOCKHEED MARTIN CORP files 8-K]]
 - [[event-140|ESI supplying solar array components to missile defense programs]]
+- [[event-198|Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering]]

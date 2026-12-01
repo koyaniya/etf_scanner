@@ -46,7 +46,6 @@ The CRS-25/NG-25 flight sustains near-term commercial demand for ISS cargo servi
 ## Sources
 
 - [NASA Invites Media to Northrop Grumman CRS-25 Station Resupply Launch](https://www.nasa.gov/news-release/nasa-invites-media-to-northrop-grumman-crs-25-station-resupply-launch/) — 2026-11-03 02:33 KST
-- [NASA’s Northrop Grumman CRS-25 Mission Overview](https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/) — 2026-11-25 04:09 KST
 
 ## Related events
 

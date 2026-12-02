@@ -38,10 +38,6 @@ The award directs a sizable near-term revenue stream and engineering workload to
 - Changes in NOAA or federal funding/priorities could affect scope or continuation of work.
 - Supply-chain constraints for specialized components could impact performance or cost under the hybrid contract.
 
-## Sources
-
-- [NASA Awards Contract for NOAA’s Near Earth Orbit Network Program](https://www.nasa.gov/news-release/nasa-awards-contract-for-noaas-near-earth-orbit-network-program/) — 2026-11-24 06:10 KST
-
 ## Related events
 
 - [[event-15|Space Force awards five companies $60 million to prototype multi-vendor connections to SpaceX-built network]]

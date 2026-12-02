@@ -44,3 +44,4 @@ Demonstrates JWST’s ongoing scientific imaging capability in the mid-infrared 
 - [[event-47|APOD: 2026 August 26 – JWST Images The Lion’s Head Nebula]]
 - [[event-67|NASA’s Moon Orbiter Spots New, ‘Once-in-Century’ Moon Crater]]
 - [[event-182|HawkEye 360, Inc. files 10-Q]]
+- [[event-199|What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists]]

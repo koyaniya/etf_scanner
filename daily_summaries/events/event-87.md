@@ -68,7 +68,7 @@ Undetermined from the supplied summaries. If any 6‑K filing contains material 
 ## Related events
 
 - [[event-29|STMicroelectronics N.V. files Form 6‑K(s) with SEC (EDGAR); contents not disclosed in supplied summaries]]
+- [[event-193|STMicroelectronics N.V. files Form 6‑K(s) on SEC EDGAR (RSS entries 2026-11-23, 2026-11-30, 2026-12-03)]]
 - [[event-53|STMicroelectronics N.V. files 6-K]]
 - [[event-124|STMicroelectronics N.V. files 6-K]]
-- [[event-193|STMicroelectronics N.V. files Form 6-K(s) to SEC EDGAR]]
 - [[event-100|Jena-Optronik is proud to partner with MDA Space for its first ASTRO HP mission.]]

@@ -42,7 +42,6 @@ The Form 6‑K filing(s) could disclose material corporate, financial, contract,
 
 - [Telesat Corp files 6-K](https://www.sec.gov/Archives/edgar/data/1845840/000121390026113524/ea0309824-01.htm) — 2026-10-29 20:00 KST
 - [Telesat Corp files 6-K](https://www.sec.gov/Archives/edgar/data/1845840/000121390026113528/ea0309749-6k_telesat.htm) — 2026-10-29 20:12 KST
-- [Telesat Corp files 6-K](https://www.sec.gov/Archives/edgar/data/1845840/000121390026121821/ea0312733-6k_telesat.htm) — 2026-11-19 06:13 KST
 
 ## Related events
 

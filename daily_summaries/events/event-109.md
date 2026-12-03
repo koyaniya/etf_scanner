@@ -41,6 +41,7 @@ A Form 10-Q is a routine quarterly SEC filing that may contain updated financial
 
 - [[event-65|Iridium Communications Inc. files multiple Form 8-K(s) on SEC EDGAR (multiple EDGAR items reported)]]
 - [[event-71|Iridium Communications Inc. files 8-K]]
+- [[event-201|Iridium Communications Inc. files 8-K]]
 - [[event-6|Rocket Lab to test Space Force data network connection in orbit in 2027]]
 - [[event-7|Lynk and Omnispace form Elveo Mobile to advance D2D services]]
 - [[event-9|Intuitive Machines wins contract for three GEO satellites]]
@@ -48,4 +49,3 @@ A Form 10-Q is a routine quarterly SEC filing that may contain updated financial
 - [[event-23|Kepler books Neutron for 2028 optical relay launch]]
 - [[event-30|Multiple Form 6‑K filings by GILAT SATELLITE NETWORKS LTD posted to SEC EDGAR (Aug–Nov 2026)]]
 - [[event-34|Telesat lands $1.63 billion Canadian defense contract]]
-- [[event-36|Amazon files application for direct-to-device satellite constellation]]

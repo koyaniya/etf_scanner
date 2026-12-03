@@ -52,6 +52,7 @@ Form 8-K filings can disclose material corporate developments (financials, contr
 
 - [[event-109|Iridium Communications Inc. files 10-Q]]
 - [[event-71|Iridium Communications Inc. files 8-K]]
+- [[event-201|Iridium Communications Inc. files 8-K]]
 - [[event-6|Rocket Lab to test Space Force data network connection in orbit in 2027]]
 - [[event-7|Lynk and Omnispace form Elveo Mobile to advance D2D services]]
 - [[event-9|Intuitive Machines wins contract for three GEO satellites]]
@@ -59,4 +60,3 @@ Form 8-K filings can disclose material corporate developments (financials, contr
 - [[event-23|Kepler books Neutron for 2028 optical relay launch]]
 - [[event-30|Multiple Form 6‑K filings by GILAT SATELLITE NETWORKS LTD posted to SEC EDGAR (Aug–Nov 2026)]]
 - [[event-34|Telesat lands $1.63 billion Canadian defense contract]]
-- [[event-36|Amazon files application for direct-to-device satellite constellation]]

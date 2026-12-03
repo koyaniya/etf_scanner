@@ -34,10 +34,6 @@ This is a routine regulatory/financial disclosure. The 10-Q could contain quarte
 - The RSS summary does not include the filing's contents, so material changes to Momentus's financial condition, going-concern disclosures, or legal contingencies—if present—cannot be assessed from this summary.
 - If the 10-Q contains adverse disclosures, those could negatively affect investor sentiment or the company's ability to raise capital; conversely, positive disclosures could improve sentiment. The summary provides no basis to judge which applies.
 
-## Sources
-
-- [Momentus Inc. files 10-Q](https://www.sec.gov/Archives/edgar/data/1781162/000162828026075311/mnts-20260930.htm) — 2026-11-21 06:48 KST
-
 ## Related events
 
 - [[event-44|Momentus Inc. files 8-K]]

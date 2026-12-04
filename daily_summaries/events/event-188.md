@@ -35,10 +35,6 @@ Scheduling of the CRS-25 launch maintains the ISS resupply cadence and represent
 - Scheduled launch date/time is a target and may change (subject to weather, technical issues, or range availability).
 - Prelaunch activities (e.g., vehicle processing, payload readiness) could introduce delays or schedule slips.
 
-## Sources
-
-- [NASA Sets Coverage for Northrop Grumman CRS-25 Launch, Prelaunch](https://www.nasa.gov/news-release/nasa-sets-coverage-for-northrop-grumman-crs-25-launch-prelaunch/) — 2026-11-19 07:19 KST
-
 ## Related events
 
 - [[event-145|NASA Invites Media to Northrop Grumman CRS-25 Station Resupply Launch]]

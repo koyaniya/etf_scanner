@@ -47,7 +47,6 @@ This is a corporate regulatory disclosure; any industry or market impact depends
 - [AST SpaceMobile, Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/1780312/000149315226050513/form8-k.htm) — 2026-11-07 07:00 KST
 - [AST SpaceMobile, Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/1780312/000119312526453758/asts-20261109.htm) — 2026-11-10 06:49 KST
 - [AST SpaceMobile, Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/1780312/000149315226050865/form8-k.htm) — 2026-11-10 22:00 KST
-- [AST SpaceMobile, Inc. files 8-K](https://www.sec.gov/Archives/edgar/data/1780312/000149315226053080/form8-k.htm) — 2026-11-19 06:35 KST
 
 ## Related events
 

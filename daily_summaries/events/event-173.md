@@ -41,7 +41,6 @@ Primarily a public-outreach and symbolic milestone that underscores the longevit
 ## Sources
 
 - [NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities](https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/) — 2026-11-11 04:22 KST
-- [NASA’s Voyager 1 Makes History Reaching One Light-Day From Earth](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) — 2026-11-19 23:31 KST
 
 ## Related events
 

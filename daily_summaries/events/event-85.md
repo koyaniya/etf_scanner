@@ -48,6 +48,7 @@ Likely a routine corporate/regulatory disclosure with limited apparent impact on
 
 - [[event-185|Starfighters Space, Inc. files 10-Q]]
 - [[event-33|Starfighters Space, Inc. files 10-Q]]
+- [[event-202|Starfighters Space, Inc. files 8-K]]
 - [[event-27|Satellite manufacturing thrives in California despite cost and regulatory pressures]]
 - [[event-30|Multiple Form 6‑K filings by GILAT SATELLITE NETWORKS LTD posted to SEC EDGAR (Aug–Nov 2026)]]
 - [[event-98|Sidus Space Inc. files multiple Form 8‑K notices on SEC EDGAR (multiple RSS items)]]

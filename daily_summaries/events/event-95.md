@@ -50,6 +50,6 @@ This advances optical-hardware development for the LISA gravitational-wave obser
 - [[event-43|Nancy Grace Roman Space Telescope Launches Aboard SpaceX Falcon Heavy]]
 - [[event-90|NASA to Cover Northrop Grumman CRS-24 Spacecraft Departure]]
 - [[event-93|NASA’s SpaceX 35th Commercial Resupply Mission Overview]]
-- [[event-134|L3HARRIS TECHNOLOGIES, INC. /DE/ files 8-K (SEC EDGAR summaries)]]
+- [[event-134|L3HARRIS TECHNOLOGIES, INC. files multiple Form 8-Ks (Oct–Dec 2026)]]
 - [[event-138|L3HARRIS TECHNOLOGIES, INC. /DE/ files 10-Q]]
 - [[event-145|NASA Invites Media to Northrop Grumman CRS-25 Station Resupply Launch]]

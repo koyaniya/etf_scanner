@@ -32,10 +32,6 @@ If the study's findings are robust, they could influence how space companies pri
 - Summary does not include study results, methodology, or which companies (if any) were specifically analyzed or named, limiting ability to assess impact.
 - The article summary is brief and truncated; additional details in the full article could change the assessment.
 
-## Sources
-
-- [What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists](https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/) — 2026-12-02 00:45 KST
-
 ## Related events
 
 - [[event-1|NRO to expand use of HawkEye 360’s satellite intelligence]]
@@ -45,3 +41,4 @@ If the study's findings are robust, they could influence how space companies pri
 - [[event-67|NASA’s Moon Orbiter Spots New, ‘Once-in-Century’ Moon Crater]]
 - [[event-139|NASA’s James Webb Space Telescope Captures Eerie Cat’s Head]]
 - [[event-182|HawkEye 360, Inc. files 10-Q]]
+- [[event-206|NASA’s Roman Space Telescope First Images Revealed]]

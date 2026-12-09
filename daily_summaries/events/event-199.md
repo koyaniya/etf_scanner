@@ -42,3 +42,5 @@ If the study's findings are robust, they could influence how space companies pri
 - [[event-139|NASA’s James Webb Space Telescope Captures Eerie Cat’s Head]]
 - [[event-182|HawkEye 360, Inc. files 10-Q]]
 - [[event-206|NASA’s Roman Space Telescope First Images Revealed]]
+- [[event-208|NASA Selects First Vendors for Space Weather Constellation]]
+- [[event-209|Hunting for Hidden Fires in the Amazon]]

@@ -52,4 +52,4 @@ This contract expands Rocket Lab's presence in U.S. national-security launch sup
 - [[event-39|SpaceX wins $1.6 billion in launch orders for military satellite networks]]
 - [[event-42|Aerospace demonstrates DiskSats in low-Earth orbit]]
 - [[event-80|NASA’s SpaceX Crew-13 Launches]]
-- [[event-1|NRO to expand use of HawkEye 360’s satellite intelligence]]
+- [[event-208|NASA Selects First Vendors for Space Weather Constellation]]

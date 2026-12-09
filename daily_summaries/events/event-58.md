@@ -44,3 +44,5 @@ The observation demonstrates routine Earth-observation satellite capability to i
 - [[event-68|Satrec Initiative to build 10-centimeter-class optical satellites for Hanwha constellation]]
 - [[event-100|Jena-Optronik is proud to partner with MDA Space for its first ASTRO HP mission.]]
 - [[event-141|Vega Island Frozen in Fright]]
+- [[event-208|NASA Selects First Vendors for Space Weather Constellation]]
+- [[event-209|Hunting for Hidden Fires in the Amazon]]

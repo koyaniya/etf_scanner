@@ -44,3 +44,4 @@ Frequency Electronics Inc filed Form 8-K disclosures on SEC EDGAR. Two separate 
 - [[event-60|FREQUENCY ELECTRONICS INC files 8-K]]
 - [[event-63|FREQUENCY ELECTRONICS INC files 10-Q]]
 - [[event-94|FREQUENCY ELECTRONICS INC files 8-K]]
+- [[event-210|FREQUENCY ELECTRONICS INC files 8-K]]

@@ -44,3 +44,5 @@ An 8-K is a vehicle for reporting potentially material corporate events (e.g., c
 
 - [[event-103|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K]]
 - [[event-104|COMTECH TELECOMMUNICATIONS CORP /DE/ files 10-K]]
+- [[event-212|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K]]
+- [[event-213|COMTECH TELECOMMUNICATIONS CORP /DE/ files 10-Q]]

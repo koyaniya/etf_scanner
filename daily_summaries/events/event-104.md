@@ -41,3 +41,5 @@ Routine annual SEC filing/ regulatory disclosure. The 10-K may contain financial
 
 - [[event-89|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K (EDGAR entries 2026-10-01 and 2026-10-14)]]
 - [[event-103|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K]]
+- [[event-212|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K]]
+- [[event-213|COMTECH TELECOMMUNICATIONS CORP /DE/ files 10-Q]]

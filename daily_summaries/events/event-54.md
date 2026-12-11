@@ -40,3 +40,5 @@ Unknown from the summary alone. The 8-K could report routine corporate matters o
 ## Related events
 
 - [[event-55|Planet Labs PBC files 10-Q]]
+- [[event-215|Planet Labs PBC files 8-K]]
+- [[event-216|Planet Labs PBC files 10-Q]]

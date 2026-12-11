@@ -40,3 +40,5 @@ Unclear from the summary — an 8-K filing can contain a range of material discl
 
 - [[event-89|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K (EDGAR entries 2026-10-01 and 2026-10-14)]]
 - [[event-104|COMTECH TELECOMMUNICATIONS CORP /DE/ files 10-K]]
+- [[event-212|COMTECH TELECOMMUNICATIONS CORP /DE/ files 8-K]]
+- [[event-213|COMTECH TELECOMMUNICATIONS CORP /DE/ files 10-Q]]
